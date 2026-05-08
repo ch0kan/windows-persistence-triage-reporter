@@ -1,0 +1,43 @@
+{
+  "suspicious_paths": [
+    "C:\\Users\\Public\\",
+    "C:\\Windows\\Temp\\",
+    "C:\\ProgramData\\",
+    "\\AppData\\Local\\Temp\\",
+    "\\AppData\\Roaming\\"
+  ],
+  "suspicious_process_terms": [
+    "powershell.exe",
+    "pwsh.exe",
+    "\\cmd.exe",
+    "wscript.exe",
+    "cscript.exe",
+    "mshta.exe",
+    "rundll32.exe",
+    "regsvr32.exe",
+    "certutil.exe",
+    "bitsadmin.exe"
+  ],
+  "suspicious_argument_terms": [
+    "-EncodedCommand",
+    "-enc",
+    "-WindowStyle Hidden",
+    "-w hidden",
+    "-ExecutionPolicy Bypass",
+    "-ep bypass",
+    "DownloadString",
+    "Invoke-WebRequest",
+    "Invoke-Expression",
+    " IEX ",
+    "FromBase64String"
+  ],
+  "suspicious_name_terms": [
+    "update",
+    "chrome",
+    "security",
+    "backup",
+    "helper",
+    "service",
+    "driver"
+  ]
+}

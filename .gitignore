@@ -1,0 +1,15 @@
+# PowerShell
+*.ps1xml
+*.pssc
+*.psrc
+
+# Generated local output
+reports/
+*.log
+*.tmp
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

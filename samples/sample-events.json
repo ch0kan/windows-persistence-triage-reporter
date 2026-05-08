@@ -1,0 +1,44 @@
+[
+  {
+    "event_id": 7045,
+    "log": "System",
+    "provider": "Service Control Manager",
+    "description": "A service was installed on the system.",
+    "triage_value": "Useful for reviewing newly installed services that may be used for persistence."
+  },
+  {
+    "event_id": 4698,
+    "log": "Security",
+    "provider": "Microsoft Windows security auditing",
+    "description": "A scheduled task was created.",
+    "triage_value": "Useful for validating suspicious scheduled task creation time."
+  },
+  {
+    "event_id": 4702,
+    "log": "Security",
+    "provider": "Microsoft Windows security auditing",
+    "description": "A scheduled task was updated.",
+    "triage_value": "Useful for identifying task action or trigger changes."
+  },
+  {
+    "event_id": 4720,
+    "log": "Security",
+    "provider": "Microsoft Windows security auditing",
+    "description": "A user account was created.",
+    "triage_value": "Useful for reviewing newly created local users."
+  },
+  {
+    "event_id": 4722,
+    "log": "Security",
+    "provider": "Microsoft Windows security auditing",
+    "description": "A user account was enabled.",
+    "triage_value": "Useful for identifying disabled accounts that were re-enabled."
+  },
+  {
+    "event_id": 4732,
+    "log": "Security",
+    "provider": "Microsoft Windows security auditing",
+    "description": "A member was added to a local group.",
+    "triage_value": "Useful for reviewing additions to the local Administrators group."
+  }
+]
